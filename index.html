@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inspiration Lookbook</title>
+<meta name="description" content="79 top-rated inspirational websites, grouped, described and linked.">
+<meta name="design-source" content="ClickUp (Refero Styles) — https://styles.refero.design/style/efcb73cb-b84a-4ae7-9a2b-e1116f79f130">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Sometype+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --white:#fff;--ink:#202020;--onyx:#090c1d;--carbon:#2a2a2a;--slate:#646464;--ash:#838383;
+  --cloud:#d4d4d4;--bone:#e8e8e8;--mist:#f8f9fa;--plaster:#e9ebf0;
+  --violet:#6647f0;--violet-tint:#efeaff;--blue:#0091ff;
+  --grad:linear-gradient(83deg,#40ddff -5%,#7612fa 51%,#fa18e3 125%);
+  --conic:conic-gradient(from var(--a,90deg),rgb(125,91,231) 19%,rgb(188,63,218) 28%,rgb(250,36,206) 37%,rgb(251,73,165) 45%,rgb(252,109,123) 52%,rgb(253,132,97) 55%,rgb(253,154,70) 58%,rgb(246,135,198) 65%,rgb(163,160,224) 80%,rgb(79,185,250) 95%,rgb(0,145,255) 100%);
+  --f-display:'Plus Jakarta Sans',ui-sans-serif,system-ui,sans-serif;
+  --f-text:'Inter',ui-sans-serif,system-ui,sans-serif;
+  --f-mono:'Sometype Mono',ui-monospace,Menlo,monospace;
+  --r-pill:9999px;--r-card:16px;--r-img:12px;
+  --shadow-subtle:rgba(0,0,0,.08) 0 1px 3px 0,rgba(0,0,0,.06) 0 1px 2px -1px;
+  --shadow-hover:rgba(18,43,165,.05) 0 1px 1px -.5px,rgba(18,43,165,.05) 0 3px 3px -1.5px,rgba(18,43,165,.06) 0 6px 6px -3px,rgba(18,43,165,.07) 0 12px 12px -6px,rgba(18,43,165,.07) 0 24px 24px -12px;
+  --maxw:1280px;
+}
+@property --a{syntax:'<angle>';initial-value:90deg;inherits:false}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:150px}
+body{margin:0;background:var(--white);color:var(--carbon);font-family:var(--f-text);font-size:16px;line-height:1.5;letter-spacing:-.01em;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 32px}
+.mono{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.07em;text-transform:uppercase}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.86);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid var(--bone)}
+.nav-row{display:flex;align-items:center;gap:16px;height:64px}
+.brand{font-family:var(--f-display);font-weight:800;font-size:19px;letter-spacing:-.04em;color:var(--onyx);display:flex;align-items:center;gap:10px}
+.brand i{width:22px;height:22px;border-radius:7px;background:var(--grad);display:block}
+.search{margin-left:auto;position:relative;flex:0 1 340px}
+.search input{width:100%;height:40px;border-radius:var(--r-pill);border:1px solid var(--cloud);background:var(--white);padding:0 16px 0 40px;font:500 14px var(--f-text);color:var(--ink);outline:none;transition:border-color .2s,box-shadow .2s}
+.search input:focus{border-color:var(--violet);box-shadow:0 0 0 4px var(--violet-tint)}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--ash)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 14px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;height:34px;padding:0 14px;border-radius:var(--r-pill);border:1px solid var(--cloud);background:var(--white);font:600 13px var(--f-display);color:var(--carbon);cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:background .18s,color .18s,border-color .18s,transform .18s cubic-bezier(.34,1.56,.64,1)}
+.chip:hover{border-color:var(--onyx)}
+.chip:active{transform:scale(.96)}
+.chip[aria-pressed=true]{background:var(--onyx);color:var(--white);border-color:var(--onyx)}
+.chip span{font-family:var(--f-mono);font-weight:400;font-size:11px;opacity:.6}
+
+/* hero */
+.hero{padding:72px 0 40px}
+.eyebrow{color:var(--violet);margin-bottom:18px;display:flex;gap:10px;align-items:center}
+.eyebrow b{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--violet)}
+h1{font-family:var(--f-display);font-weight:800;color:var(--onyx);font-size:clamp(44px,7.4vw,92px);line-height:.98;letter-spacing:-.045em;margin:0;max-width:13ch}
+h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{max-width:560px;margin:22px 0 0;font-size:18px;color:var(--slate)}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.stat{height:36px;padding:0 16px;border-radius:var(--r-pill);background:var(--plaster);display:inline-flex;align-items:center;gap:8px;font:600 13px var(--f-display);color:var(--onyx)}
+.stat.fav{position:relative;background:var(--white);isolation:isolate}
+.stat.fav::before{content:"";position:absolute;inset:-1.5px;border-radius:inherit;background:var(--conic);z-index:-2;animation:spin 6s linear infinite}
+.stat.fav::after{content:"";position:absolute;inset:0;border-radius:inherit;background:var(--white);z-index:-1}
+@keyframes spin{to{--a:450deg}}
+
+/* groups */
+.group{padding:44px 0 8px;border-top:1px solid var(--bone)}
+.group-head{display:flex;align-items:baseline;gap:14px;margin-bottom:26px;flex-wrap:wrap}
+h2{font-family:var(--f-display);font-weight:800;color:var(--onyx);font-size:clamp(26px,3.2vw,38px);letter-spacing:-.04em;line-height:1.05;margin:0}
+.group-head .mono{color:var(--ash)}
+.group-head p{flex-basis:100%;margin:2px 0 0;color:var(--slate);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:28px 24px}
+
+.card{display:flex;flex-direction:column;border-radius:var(--r-card);padding:10px 10px 18px;transition:background .25s,box-shadow .3s,transform .35s cubic-bezier(.34,1.56,.64,1)}
+.card:hover{background:var(--white);box-shadow:var(--shadow-hover),0 0 0 1px var(--bone);transform:translateY(-4px)}
+.shot{position:relative;aspect-ratio:16/10;border-radius:var(--r-img);overflow:hidden;background:var(--plaster);box-shadow:var(--shadow-subtle),0 0 0 1px rgba(9,12,29,.06)}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.card:hover .shot img{transform:scale(1.035)}
+.open{position:absolute;right:10px;bottom:10px;height:30px;padding:0 12px;border-radius:var(--r-pill);background:var(--onyx);color:var(--white);font:600 12px var(--f-display);display:flex;align-items:center;gap:6px;opacity:0;transform:translateY(6px);transition:opacity .2s,transform .3s cubic-bezier(.34,1.56,.64,1)}
+.card:hover .open,.card:focus-visible .open{opacity:1;transform:none}
+.star{position:absolute;left:10px;top:10px;height:26px;padding:0 10px;border-radius:var(--r-pill);background:var(--white);color:var(--violet);font:700 11.5px var(--f-display);display:flex;align-items:center;gap:4px;box-shadow:var(--shadow-subtle)}
+.meta{padding:14px 4px 0}
+.row{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+h3{font-family:var(--f-display);font-weight:700;color:var(--onyx);font-size:17px;letter-spacing:-.02em;margin:0;line-height:1.25}
+.host{color:var(--ash);font-family:var(--f-mono);font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:45%}
+.desc{margin:6px 0 0;color:var(--slate);font-size:14px;line-height:1.5}
+.note{margin-top:12px;align-self:flex-start;display:inline-flex;align-items:center;gap:6px;max-width:100%;padding:5px 11px;border-radius:var(--r-pill);background:var(--violet-tint);color:var(--violet);font:600 12px var(--f-display)}
+.card:focus-visible{outline:2px solid var(--violet);outline-offset:3px}
+
+.empty{display:none;padding:80px 0;text-align:center;color:var(--slate)}
+.empty h2{margin-bottom:8px}
+footer{margin-top:64px;padding:28px 0 48px;border-top:1px solid var(--bone);color:var(--ash);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media (max-width:640px){
+  .wrap{padding:0 16px}
+  .nav-row{height:58px}
+  .search{flex:1 1 auto}
+  .brand span{display:none}
+  .hero{padding:44px 0 28px}
+  .lede{font-size:16px}
+  .grid{grid-template-columns:1fr;gap:18px}
+  .card{padding:0 0 14px}
+  .card:hover{transform:none;box-shadow:none}
+  .open{opacity:1;transform:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <div class="nav-row">
+      <a class="brand" href="#top"><i></i><span>Lookbook</span></a>
+      <label class="search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Search sites, styles, notes" autocomplete="off" aria-label="Search">
+      </label>
+    </div>
+    <nav class="chips" id="chips" aria-label="Filter"></nav>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+  <section class="hero">
+    <div class="eyebrow mono"><b></b>Top-rated inspirational websites</div>
+    <h1>Websites worth <em>stealing</em> from.</h1>
+    <p class="lede">Every site from the Notes list, grouped by type, with a landing-page snapshot, a one-line read and your own notes. Click any card to open the site.</p>
+    <div class="stats" id="stats"></div>
+  </section>
+  <div id="groups"></div>
+  <div class="empty" id="empty"><h2>Nothing matches.</h2><p>Try another word or clear the filter.</p></div>
+  <footer class="mono"><span>Snapshots taken 7 Nov 2026</span><span>Design: ClickUp style (Refero Styles)</span></footer>
+</main>
+
+<script>
+const DATA = {"groups": ["Agencies & creative studios", "Designer portfolios & templates", "Film, production & motion", "Storytelling & scrollytelling (pitch deck / explainer ideas)", "Food & drink brands", "Fashion, beauty & lifestyle", "Real estate, hospitality & interiors", "Apps, AI tools & type"], "sites": [{"id": 0, "group": "Agencies & creative studios", "name": "studiors", "desc": "Belgian web design studio. Big serif/sans hero, dark palette, smooth scroll.", "url": "https://studiors.be/", "host": "studiors.be", "note": "", "fav": false, "img": "thumbs/00.webp"}, {"id": 2, "group": "Agencies & creative studios", "name": "Metalab — Robinhood", "desc": "Product design case study for Robinhood's advisory product. Clean case-study storytelling.", "url": "https://www.metalab.com/work/robinhood", "host": "metalab.com", "note": "", "fav": false, "img": "thumbs/02.webp"}, {"id": 13, "group": "Agencies & creative studios", "name": "Shader", "desc": "Swedish creative development studio for interactive 3D and AI. Moody product-photo hero.", "url": "https://www.shader.se/#contact", "host": "shader.se", "note": "", "fav": false, "img": "thumbs/13.webp"}, {"id": 18, "group": "Agencies & creative studios", "name": "Synchronized", "desc": "Full-service digital creative studio. Big script-meets-serif typography on dark.", "url": "https://synchronized.studio/", "host": "synchronized.studio", "note": "", "fav": false, "img": "thumbs/18.webp"}, {"id": 20, "group": "Agencies & creative studios", "name": "Watson", "desc": "LA brand and entertainment studio. Huge condensed type with inline image 'words'.", "url": "https://watson.la/", "host": "watson.la", "note": "", "fav": false, "img": "thumbs/20.webp"}, {"id": 26, "group": "Agencies & creative studios", "name": "Nothin'", "desc": "Paris augmented-creative studio. Massive black wordmark on white, very minimal.", "url": "https://www.noth.in/", "host": "noth.in", "note": "", "fav": false, "img": "thumbs/26.webp"}, {"id": 39, "group": "Agencies & creative studios", "name": "HUE&CRY", "desc": "Brand and growth studio. 'MAKE THE INTERNET stare.' Bold black type with a pink script accent.", "url": "https://www.huuuuue.agency/", "host": "huuuuue.agency", "note": "design kit", "fav": true, "img": "thumbs/39.webp"}, {"id": 43, "group": "Agencies & creative studios", "name": "SEE ME Creative", "desc": "Full-service creative agency. Large italic serif statement over a photo collage.", "url": "https://seemecreative.com/", "host": "seemecreative.com", "note": "", "fav": false, "img": "thumbs/43.webp"}, {"id": 53, "group": "Agencies & creative studios", "name": "Glitch&Grit", "desc": "Creative studio. Neon green type over grey cut-out shapes and project collage.", "url": "https://glitchandgrit.com", "host": "glitchandgrit.com", "note": "", "fav": false, "img": "thumbs/53.webp"}, {"id": 54, "group": "Agencies & creative studios", "name": "Akaru", "desc": "Lyon web agency. Heavy condensed wordmark beside architecture imagery.", "url": "https://www.akaru.fr/", "host": "akaru.fr", "note": "", "fav": false, "img": "thumbs/54.webp"}, {"id": 58, "group": "Agencies & creative studios", "name": "Dash", "desc": "London branding agency for e-commerce brands. Dark, serif-italic headline.", "url": "https://www.dashcreative.co/about", "host": "dashcreative.co", "note": "", "fav": false, "img": "thumbs/58.webp"}, {"id": 59, "group": "Agencies & creative studios", "name": "Nudot Studio", "desc": "Taiwanese web/brand studio. 3D moss-and-mushroom render, 'STUDIO DIGITAL' type.", "url": "https://nudot.com.tw/?ref=minimal.gallery", "host": "nudot.com.tw", "note": "", "fav": false, "img": "thumbs/59.webp"}, {"id": 62, "group": "Agencies & creative studios", "name": "The Donut Studio", "desc": "Multidisciplinary creative studio. Black, retro-game 'tap PLAY' interaction.", "url": "https://www.donut-studio.com/", "host": "donut-studio.com", "note": "", "fav": false, "img": "thumbs/62.webp"}, {"id": 63, "group": "Agencies & creative studios", "name": "Resn", "desc": "Creative digital agency (NZ). Dark, glitchy red 3D imagery and client list.", "url": "https://resn.co.nz/#!/about", "host": "resn.co.nz", "note": "", "fav": false, "img": "thumbs/63.webp"}, {"id": 64, "group": "Agencies & creative studios", "name": "Monolog", "desc": "Brand and web studio for B2B. Big black headline on light grey.", "url": "https://bymonolog.com/", "host": "bymonolog.com", "note": "", "fav": false, "img": "thumbs/64.webp"}, {"id": 65, "group": "Agencies & creative studios", "name": "Immersive Garden", "desc": "Paris digital experience studio. Plaster-relief 3D sculpture, quiet serif.", "url": "https://immersive-g.com/", "host": "immersive-g.com", "note": "", "fav": false, "img": "thumbs/65.webp"}, {"id": 66, "group": "Agencies & creative studios", "name": "Made in Evolve", "desc": "Shopify Plus e-commerce agency. Huge white caps over dark photo.", "url": "https://madeinevolve.com/", "host": "madeinevolve.com", "note": "", "fav": false, "img": "thumbs/66.webp"}, {"id": 68, "group": "Agencies & creative studios", "name": "MINO", "desc": "Real-estate creative agency. Lush architectural renders, 'Framing the future'.", "url": "https://mino.works/", "host": "mino.works", "note": "", "fav": false, "img": "thumbs/68.webp"}, {"id": 71, "group": "Agencies & creative studios", "name": "Active Theory", "desc": "Famous WebGL creative studio. Immersive 3D work showcase.", "url": "https://activetheory.net/work", "host": "activetheory.net", "note": "", "fav": false, "img": "thumbs/71.webp"}, {"id": 78, "group": "Agencies & creative studios", "name": "ALET Agency", "desc": "Copenhagen creative studio and production house. Warm editorial 'About' page.", "url": "https://aletagency.com/about-us", "host": "aletagency.com", "note": "", "fav": false, "img": "thumbs/78.webp"}, {"id": 67, "group": "Designer portfolios & templates", "name": "Portz", "desc": "Framer portfolio/agency template. Bold black with lime accent.", "url": "https://portz.framer.website/", "host": "portz.framer.website", "note": "", "fav": false, "img": "thumbs/67.webp"}, {"id": 69, "group": "Designer portfolios & templates", "name": "Niccolò Miranda", "desc": "Designer/developer portfolio. Vintage book-spine layout, poster type.", "url": "https://www.niccolomiranda.com/work", "host": "niccolomiranda.com", "note": "", "fav": false, "img": "thumbs/69.webp"}, {"id": 70, "group": "Designer portfolios & templates", "name": "Ravi Klaassens", "desc": "Award-winning designer/developer. Dark portrait with red glitch effect.", "url": "https://www.raviklaassens.com/", "host": "raviklaassens.com", "note": "", "fav": false, "img": "thumbs/70.webp"}, {"id": 48, "group": "Designer portfolios & templates", "name": "Save Food (Adam Mount)", "desc": "Case study: marketplace for discounted unsold restaurant meals. Pixel-style type, soft colours.", "url": "https://adammount.org/projects/save-food", "host": "adammount.org", "note": "", "fav": false, "img": "thumbs/48.webp"}, {"id": 52, "group": "Designer portfolios & templates", "name": "QuantumFlux", "desc": "Framer template for an AI tools company. Clean light/dark split hero.", "url": "https://quantumflux.framer.ai/", "host": "quantumflux.framer.ai", "note": "", "fav": false, "img": "thumbs/52.webp"}, {"id": 10, "group": "Film, production & motion", "name": "Black Mango Production", "desc": "Production company. Giant black-and-white display type with a 3D object.", "url": "https://www.blackmangoproduction.com/", "host": "blackmangoproduction.com", "note": "", "fav": false, "img": "thumbs/10.webp"}, {"id": 11, "group": "Film, production & motion", "name": "Forms — Nike Air Max DN8", "desc": "Studio case film for Nike Air Max DN8. Full-screen cinematic video.", "url": "https://www.forms.world/works/airmax-dn8/", "host": "forms.world", "note": "", "fav": false, "img": "thumbs/11.webp"}, {"id": 17, "group": "Film, production & motion", "name": "Siena Film Foundation", "desc": "Boutique film production house. Immersive drag-to-navigate film experience.", "url": "https://siena.film/", "host": "siena.film", "note": "", "fav": false, "img": "thumbs/17.webp"}, {"id": 19, "group": "Film, production & motion", "name": "Tool — Fitbit 'Patterns'", "desc": "Production company case page for a Fitbit spot. Video-first work page.", "url": "https://toolofna.com/content/work/fitbit-patterns-2/", "host": "toolofna.com", "note": "", "fav": false, "img": "thumbs/19.webp"}, {"id": 25, "group": "Film, production & motion", "name": "Summer of Jumpman", "desc": "Jordan Brand Paris campaign by Youssri Rahman. Photo + video campaign showcase.", "url": "https://www.youssrirahman.com/projects/summer-of-jumpman", "host": "youssrirahman.com", "note": "another potential pitch deck", "fav": false, "img": "thumbs/25.webp"}, {"id": 40, "group": "Film, production & motion", "name": "BLÆD Agency", "desc": "Fashion event production. Strong portrait photos with heavy black type.", "url": "https://blaedagency.com/", "host": "blaedagency.com", "note": "", "fav": false, "img": "thumbs/40.webp"}, {"id": 56, "group": "Film, production & motion", "name": "THE LINE", "desc": "BAFTA-nominated London animation studio. Red/black, chunky wordmark.", "url": "https://thelinestudio.com/", "host": "thelinestudio.com", "note": "", "fav": false, "img": "thumbs/56.webp"}, {"id": 57, "group": "Film, production & motion", "name": "Bennett & Clive", "desc": "Creative production company. Client names in big white type over imagery.", "url": "https://bennettandclive.com/", "host": "bennettandclive.com", "note": "", "fav": false, "img": "thumbs/57.webp"}, {"id": 60, "group": "Film, production & motion", "name": "Bittercreek — Sara Landry 'Heaven'", "desc": "Music video case page. Dark, mono type credits next to the film.", "url": "https://www.bittercreek.studio/projects/sara-landry-heaven", "host": "bittercreek.studio", "note": "", "fav": false, "img": "thumbs/60.webp"}, {"id": 72, "group": "Film, production & motion", "name": "Truck'N Roll", "desc": "Live entertainment logistics. Swiss-style poster layout, black and white.", "url": "https://trucknroll.com/culture", "host": "trucknroll.com", "note": "", "fav": false, "img": "thumbs/72.webp"}, {"id": 22, "group": "Storytelling & scrollytelling (pitch deck / explainer ideas)", "name": "Carl's Finest Rapeseed Oils", "desc": "Scrollytelling demo: watercolour fields animate into the product story.", "url": "https://scrollytelling.explanideo.de/", "host": "scrollytelling.explanideo.de", "note": "for pitch deck", "fav": false, "img": "thumbs/22.webp"}, {"id": 24, "group": "Storytelling & scrollytelling (pitch deck / explainer ideas)", "name": "Richard Mille — Le Mans Classic", "desc": "'Below the Line' photo story from Le Mans Classic. Huge yellow condensed type.", "url": "https://lemansclassic.richardmille.com/en/podium", "host": "lemansclassic.richardmille.com", "note": "another potential pitch deck", "fav": false, "img": "thumbs/24.webp"}, {"id": 27, "group": "Storytelling & scrollytelling (pitch deck / explainer ideas)", "name": "Pioneer — Corn Revolutionized", "desc": "Resn-built story about corn seed science. Glowing DNA strand, dark cinematic scroll.", "url": "https://cornrevolution.resn.global/#science", "host": "cornrevolution.resn.global", "note": "another potential pitch deck", "fav": false, "img": "thumbs/27.webp"}, {"id": 28, "group": "Storytelling & scrollytelling (pitch deck / explainer ideas)", "name": "The Triadic Ballet", "desc": "AI reinterpretation of Oskar Schlemmer's 1922 ballet. Bauhaus black/white, three acts.", "url": "https://www.thetriadicballetai.com/", "host": "thetriadicballetai.com", "note": "", "fav": false, "img": "thumbs/28.webp"}, {"id": 29, "group": "Storytelling & scrollytelling (pitch deck / explainer ideas)", "name": "Through Sliding Doors (Rosie's Place)", "desc": "Interactive graphic novel about young people's real stories. Chapter-based.", "url": "https://through-sliding-doors.rosiesplace.org.au/chapter-3", "host": "through-sliding-doors.rosiesplace.org.au", "note": "film type: pitch deck", "fav": false, "img": "thumbs/29.webp"}, {"id": 51, "group": "Storytelling & scrollytelling (pitch deck / explainer ideas)", "name": "YSL Revolution", "desc": "Longread on Yves Saint Laurent's fashion revolution. Huge editorial type, red accents.", "url": "https://ysl-revolution.com/", "host": "ysl-revolution.com", "note": "", "fav": false, "img": "thumbs/51.webp"}, {"id": 21, "group": "Storytelling & scrollytelling (pitch deck / explainer ideas)", "name": "The Other Side of Truth", "desc": "#StandWithUkraine data story on the war. Yellow/blue gradient, scrolling chapters.", "url": "https://theothersideoftruth.com/", "host": "theothersideoftruth.com", "note": "", "fav": false, "img": "thumbs/21.webp"}, {"id": 74, "group": "Storytelling & scrollytelling (pitch deck / explainer ideas)", "name": "FORMAT (Obys × DES)", "desc": "Interactive lesson on format as a design tool. Black/white, oversized type.", "url": "https://format.obys.agency/", "host": "format.obys.agency", "note": "explainers", "fav": false, "img": "thumbs/74.webp"}, {"id": 75, "group": "Storytelling & scrollytelling (pitch deck / explainer ideas)", "name": "Pattern Breaking", "desc": "Explainer exposing fast-fashion dark patterns. Bold collage, charts, mock popups.", "url": "https://patternbreak.ing/", "host": "patternbreak.ing", "note": "", "fav": false, "img": "thumbs/75.webp"}, {"id": 76, "group": "Storytelling & scrollytelling (pitch deck / explainer ideas)", "name": "Oliver Wyman Forum — Mobility AI", "desc": "Report on AI adoption in mobility. Clean editorial longread.", "url": "https://www.oliverwymanforum.com/mobility/what-business-can-learn-from-mobilitys-early-ai-adoption.html", "host": "oliverwymanforum.com", "note": "", "fav": false, "img": "thumbs/76.webp"}, {"id": 77, "group": "Storytelling & scrollytelling (pitch deck / explainer ideas)", "name": "Indigo", "desc": "Contemporary jewellery house. Five audio 'tales', dark and atmospheric.", "url": "https://indigo-laboratory.it/", "host": "indigo-laboratory.it", "note": "philosophy", "fav": false, "img": "thumbs/77.webp"}, {"id": 38, "group": "Storytelling & scrollytelling (pitch deck / explainer ideas)", "name": "La Gata Perduda", "desc": "Catalan 'cartography of organisations' project. Map-like, dark, exploratory tours.", "url": "https://lagataperduda.com/en/tours/creatiu/", "host": "lagataperduda.com", "note": "", "fav": false, "img": "thumbs/38.webp"}, {"id": 3, "group": "Storytelling & scrollytelling (pitch deck / explainer ideas)", "name": "Shopify Editions Winter '26", "desc": "Shopify's product-launch site, 'The Renaissance Edition'. Classical paintings mixed with modern UI.", "url": "https://www.shopify.com/editions/winter2026", "host": "shopify.com", "note": "cool and potential agency", "fav": false, "img": "thumbs/03.webp"}, {"id": 5, "group": "Food & drink brands", "name": "Slosh Seltzer", "desc": "Party seltzer brand. You 'open the can' to start; loud pink, bold type, playful scroll.", "url": "https://sloshseltzer.com/", "host": "sloshseltzer.com", "note": "", "fav": true, "img": "thumbs/05.webp"}, {"id": 12, "group": "Food & drink brands", "name": "Bucks Sauce", "desc": "Small-batch BBQ sauce. Dark, punchy packaging-led hero with retro type.", "url": "https://buckssauce.com/", "host": "buckssauce.com", "note": "", "fav": false, "img": "thumbs/12.webp"}, {"id": 14, "group": "Food & drink brands", "name": "MANA Yerba Mate", "desc": "Quebec yerba mate brand. Colourful, illustrated, friendly shop.", "url": "https://en.manayerbamate.com/", "host": "en.manayerbamate.com", "note": "", "fav": false, "img": "thumbs/14.webp"}, {"id": 35, "group": "Food & drink brands", "name": "Don Molinico", "desc": "Stuffed piquillo peppers from Navarra. Loud food photography with bold type.", "url": "https://www.donmolinico.es/", "host": "donmolinico.es", "note": "", "fav": false, "img": "thumbs/35.webp"}, {"id": 36, "group": "Food & drink brands", "name": "Flora Café", "desc": "Wellness café. Warm, soft editorial layout with garden photos.", "url": "https://www.florawellnesscafe.com/", "host": "florawellnesscafe.com", "note": "potential terroir", "fav": false, "img": "thumbs/36.webp"}, {"id": 37, "group": "Food & drink brands", "name": "Kombu", "desc": "Quebec kombucha brand. Diagonal colour bands, fruit illustrations, product can hero.", "url": "https://www.kombudrinks.com/", "host": "kombudrinks.com", "note": "potential terroir", "fav": false, "img": "thumbs/37.webp"}, {"id": 42, "group": "Food & drink brands", "name": "Deadstock Coffee", "desc": "'Snob-free' coffee shop. Loud yellow 'SERIOUS DRIP' type and sneaker-culture vibe.", "url": "https://deadstockcoffee.com/collections/coffee", "host": "deadstockcoffee.com", "note": "", "fav": false, "img": "thumbs/42.webp"}, {"id": 45, "group": "Food & drink brands", "name": "Rye Island Roastery", "desc": "Slovak specialty coffee roaster. Soft pastel product shop.", "url": "https://ryeisland.com/produkty/kava", "host": "ryeisland.com", "note": "", "fav": false, "img": "thumbs/45.webp"}, {"id": 4, "group": "Fashion, beauty & lifestyle", "name": "Drop Edition", "desc": "Limited-edition apparel brand. Clean, image-led e-commerce with a strong model grid.", "url": "https://dropedition.com/", "host": "dropedition.com", "note": "", "fav": false, "img": "thumbs/04.webp"}, {"id": 8, "group": "Fashion, beauty & lifestyle", "name": "Sunfreaks", "desc": "Berlin biotech sunscreen with 80s/90s sun-culture styling. Retro photos, ticker, waitlist.", "url": "https://www.forsunfreaks.com/", "host": "forsunfreaks.com", "note": "", "fav": false, "img": "thumbs/08.webp"}, {"id": 23, "group": "Fashion, beauty & lifestyle", "name": "Decathlon Yestalgia", "desc": "Decathlon's retro (since 1976) collection. Stickers, shapes and photos in a playful system.", "url": "https://decathlonyestalgia.com/fr/", "host": "decathlonyestalgia.com", "note": "could be used for showing a design system", "fav": false, "img": "thumbs/23.webp"}, {"id": 33, "group": "Fashion, beauty & lifestyle", "name": "XOO Eyewear (X8)", "desc": "Futuristic eyewear shop. Product floats in a white 3D space.", "url": "https://x8.adencys.com/index.html", "host": "x8.adencys.com", "note": "", "fav": false, "img": "thumbs/33.webp"}, {"id": 34, "group": "Fashion, beauty & lifestyle", "name": "Bandit Running", "desc": "Brooklyn running apparel. Athletic photography, clean shop layout.", "url": "https://banditrunning.com/", "host": "banditrunning.com", "note": "", "fav": false, "img": "thumbs/34.webp"}, {"id": 6, "group": "Fashion, beauty & lifestyle", "name": "Izanami", "desc": "Japanese 'spirit of harmony' brand. Misty forest visuals, quiet minimal layout.", "url": "https://izanami-official.com/", "host": "izanami-official.com", "note": "", "fav": false, "img": "thumbs/06.webp"}, {"id": 47, "group": "Fashion, beauty & lifestyle", "name": "Selected.", "desc": "Berlin house-music label. Ultra-minimal black wordmark on white.", "url": "https://selectedbase.com/", "host": "selectedbase.com", "note": "", "fav": false, "img": "thumbs/47.webp"}, {"id": 49, "group": "Fashion, beauty & lifestyle", "name": "Rozalia Boma", "desc": "Romance author site. Y2K chrome lettering, holographic purple, maximalist.", "url": "https://rozaliabomawrites.com/", "host": "rozaliabomawrites.com", "note": "", "fav": false, "img": "thumbs/49.webp"}, {"id": 30, "group": "Real estate, hospitality & interiors", "name": "Elyse Residence", "desc": "Luxury residence concept. Big serif 'ELYSE' over dusk architecture photo.", "url": "https://elyse-residence-dev.webflow.io/", "host": "elyse-residence-dev.webflow.io", "note": "", "fav": false, "img": "thumbs/30.webp"}, {"id": 31, "group": "Real estate, hospitality & interiors", "name": "ERA Residence", "desc": "Mediterranean residences in Estepona. Deep plum colour, elegant serif branding.", "url": "https://www.era-residence.com/", "host": "era-residence.com", "note": "", "fav": false, "img": "thumbs/31.webp"}, {"id": 32, "group": "Real estate, hospitality & interiors", "name": "Loft Thirty One", "desc": "Design-build firm. Calm cloud imagery, small centered logo, editorial feel.", "url": "https://www.loftthirtyone.com/", "host": "loftthirtyone.com", "note": "", "fav": false, "img": "thumbs/32.webp"}, {"id": 41, "group": "Real estate, hospitality & interiors", "name": "Park Lane Copenhagen", "desc": "Boutique hotel in Hellerup. Warm luxury interiors, quiet serif branding.", "url": "https://parklanecph.com/", "host": "parklanecph.com", "note": "", "fav": false, "img": "thumbs/41.webp"}, {"id": 44, "group": "Real estate, hospitality & interiors", "name": "Relais Rossar", "desc": "Spa relais near Lake Garda. Serene landscape hero with booking bar.", "url": "https://www.relaisrossar.it/", "host": "relaisrossar.it", "note": "", "fav": false, "img": "thumbs/44.webp"}, {"id": 50, "group": "Real estate, hospitality & interiors", "name": "FIND Real Estate", "desc": "NYC-area brokerage. Clean 'Find What Moves You' hero with a 3D building.", "url": "https://www.findrealestate.com/", "host": "findrealestate.com", "note": "", "fav": false, "img": "thumbs/50.webp"}, {"id": 73, "group": "Real estate, hospitality & interiors", "name": "Uptown", "desc": "UAE renovation and fit-out company. Dark teal luxury interior renders.", "url": "https://www.uptown.ae/", "host": "uptown.ae", "note": "", "fav": false, "img": "thumbs/73.webp"}, {"id": 7, "group": "Real estate, hospitality & interiors", "name": "Mortons", "desc": "Designer lamps that simulate sunlight. Dark, product-hero layout with a glowing object.", "url": "https://www.mortonslight.com", "host": "mortonslight.com", "note": "for posture AI", "fav": false, "img": "thumbs/07.webp"}, {"id": 9, "group": "Real estate, hospitality & interiors", "name": "Arteriors", "desc": "Luxury lighting, furniture and decor. Polished high-end retail site.", "url": "https://www.arteriorshome.com/", "host": "arteriorshome.com", "note": "", "fav": false, "img": "thumbs/09.webp"}, {"id": 55, "group": "Real estate, hospitality & interiors", "name": "Adovasio", "desc": "Italian luxury wedding photographer. Airy serif type woven through the photo.", "url": "https://www.adovasio.it/", "host": "adovasio.it", "note": "", "fav": false, "img": "thumbs/55.webp"}, {"id": 61, "group": "Real estate, hospitality & interiors", "name": "Equispace", "desc": "Accessible, inclusive workspace design in India. Product-photo hero, friendly UI.", "url": "https://www.equispace.in/", "host": "equispace.in", "note": "", "fav": false, "img": "thumbs/61.webp"}, {"id": 15, "group": "Apps, AI tools & type", "name": "Mathical", "desc": "Personal finance planning app. Bold purple wordmark, rounded colourful shapes.", "url": "https://www.mathical.com/", "host": "mathical.com", "note": "Potential design kit", "fav": false, "img": "thumbs/15.webp"}, {"id": 16, "group": "Apps, AI tools & type", "name": "Mockupper", "desc": "AI tool that makes studio-grade product shots. Bright purple, playful product UI.", "url": "https://mockupper.ai/#mockupper", "host": "mockupper.ai", "note": "another potential design kit", "fav": false, "img": "thumbs/16.webp"}, {"id": 46, "group": "Apps, AI tools & type", "name": "Emmpo", "desc": "Tech life-hacks course platform. Playful 'Why? How? What?' structure.", "url": "https://emmpo.changers.studio/", "host": "emmpo.changers.studio", "note": "", "fav": false, "img": "thumbs/46.webp"}, {"id": 1, "group": "Apps, AI tools & type", "name": "Editorial New (Pangram Pangram)", "desc": "Type specimen site for a narrow editorial serif. Great reference for font and editorial layouts.", "url": "https://editorialnew.com/", "host": "editorialnew.com", "note": "", "fav": false, "img": "thumbs/01.webp"}]};
+const BLURB = {
+  "Agencies & creative studios":"Studios and agencies whose own sites set the bar.",
+  "Designer portfolios & templates":"Personal portfolios, case studies and templates to borrow from.",
+  "Film, production & motion":"Production houses and film-first work pages.",
+  "Storytelling & scrollytelling (pitch deck / explainer ideas)":"Scroll stories and explainers. Good starting points for pitch decks.",
+  "Food & drink brands":"Packaged food, drinks and cafés with strong brand worlds.",
+  "Fashion, beauty & lifestyle":"Apparel, beauty and lifestyle brands.",
+  "Real estate, hospitality & interiors":"Residences, hotels, interiors and spaces.",
+  "Apps, AI tools & type":"Product sites, AI tools and a type specimen."
+};
+const SHORT = g => g.replace(" (pitch deck / explainer ideas)","");
+const esc = s => String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const sites = DATA.sites, groups = DATA.groups;
+const favCount = sites.filter(s=>s.fav).length, noteCount = sites.filter(s=>s.note).length;
+
+document.getElementById("stats").innerHTML =
+  `<span class="stat">${sites.length} sites</span><span class="stat">${groups.length} groups</span>`+
+  `<span class="stat">${noteCount} with your notes</span><span class="stat fav">★ ${favCount} highlighted</span>`;
+
+const filters = [{k:"all",label:"All",n:sites.length},...groups.map(g=>({k:g,label:SHORT(g),n:sites.filter(s=>s.group===g).length})),
+  {k:"fav",label:"★ Highlighted",n:favCount},{k:"note",label:"With notes",n:noteCount}];
+const chips = document.getElementById("chips");
+chips.innerHTML = filters.map(f=>`<button class="chip" data-k="${esc(f.k)}" aria-pressed="${f.k==="all"}">${esc(f.label)} <span>${f.n}</span></button>`).join("");
+
+const card = s => `<a class="card" href="${esc(s.url)}" target="_blank" rel="noopener" data-id="${s.id}">
+  <div class="shot"><img src="${s.img}" alt="Landing page of ${esc(s.name)}" loading="lazy" decoding="async" width="960" height="600">
+  ${s.fav?'<span class="star">★ Highlighted</span>':""}<span class="open">Open site ↗</span></div>
+  <div class="meta"><div class="row"><h3>${esc(s.name)}</h3><span class="host">${esc(s.host)}</span></div>
+  <p class="desc">${esc(s.desc)}</p></div>${s.note?`<span class="note">📝 ${esc(s.note)}</span>`:""}</a>`;
+
+document.getElementById("groups").innerHTML = groups.map(g=>{
+  const list = sites.filter(s=>s.group===g);
+  return `<section class="group" id="${slug(g)}" data-g="${esc(g)}"><div class="group-head"><h2>${esc(SHORT(g))}</h2><span class="mono count">${list.length} sites</span><p>${esc(BLURB[g]||"")}</p></div>
+  <div class="grid">${list.map(card).join("")}</div></section>`;
+}).join("");
+
+let active = "all";
+const q = document.getElementById("q");
+function apply(){
+  const term = q.value.trim().toLowerCase();
+  let shown = 0;
+  document.querySelectorAll(".group").forEach(sec=>{
+    let n = 0;
+    sec.querySelectorAll(".card").forEach(c=>{
+      const s = sites.find(x=>x.id==c.dataset.id);
+      const okF = active==="all" || active===s.group || (active==="fav"&&s.fav) || (active==="note"&&s.note);
+      const okQ = !term || [s.name,s.desc,s.host,s.note,s.group].join(" ").toLowerCase().includes(term);
+      const ok = okF && okQ; c.style.display = ok?"":"none"; if(ok) n++;
+    });
+    sec.style.display = n?"":"none"; sec.querySelector(".count").textContent = n+(n===1?" site":" sites"); shown += n;
+  });
+  document.getElementById("empty").style.display = shown?"none":"block";
+}
+chips.addEventListener("click",e=>{
+  const b = e.target.closest(".chip"); if(!b) return;
+  active = b.dataset.k;
+  chips.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c===b));
+  apply();
+  if(groups.includes(active)) document.getElementById(slug(active)).scrollIntoView({behavior:"smooth"});
+  else if(active!=="all") document.getElementById("groups").scrollIntoView({behavior:"smooth"});
+});
+q.addEventListener("input",apply);
+</script>
+</body>
+</html>
